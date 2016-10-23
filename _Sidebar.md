@@ -1,3 +1,3 @@
 * [[wiki]]
-** [[Desktop]]
-** [[Android]]
+* [[Desktop]]
+* [[Android]]
