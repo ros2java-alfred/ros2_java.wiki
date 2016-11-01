@@ -1,7 +1,5 @@
-Talker and Listener
+Topics
 -------------------
-
-Topics:
 
 ```
 $ ros2topics_java 
@@ -17,7 +15,8 @@ Type ros2topic_java <command> -h for more detailed usage, e.g. 'ros2topic echo -
 
 ```
 
-Service:
+Services
+-------------------
 
 ```
 $ ros2services_java 
@@ -31,7 +30,8 @@ Type ros2service_java <command> -h for more detailed usage, e.g. 'ros2service_ja
 
 ```
 
-Parameter:
+Parameters
+-------------------
 
 ```
 //TODO
