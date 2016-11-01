@@ -24,7 +24,6 @@ Talker:
 ```
 . ~/ament_ws/install_isolated/local_setup.sh
 . ~/ros2_java_ws/install_isolated/local_setup.sh
-cd ~/ros2_java_ws
 talker_java
 ```
 
@@ -33,7 +32,6 @@ Listener:
 ```
 . ~/ament_ws/install_isolated/local_setup.sh
 . ~/ros2_java_ws/install_isolated/local_setup.sh
-cd ~/ros2_java_ws
 listener_java
 ```
 
@@ -45,7 +43,6 @@ Client:
 ```
 . ~/ament_ws/install_isolated/local_setup.sh
 . ~/ros2_java_ws/install_isolated/local_setup.sh
-cd ~/ros2_java_ws
 add_two_ints_client_java
 ```
 
@@ -54,9 +51,28 @@ Service:
 ```
 . ~/ament_ws/install_isolated/local_setup.sh
 . ~/ros2_java_ws/install_isolated/local_setup.sh
-cd ~/ros2_java_ws
 add_two_ints_service_java
 ```
+
+Parameters
+------------------
+
+Set and Get parameters:
+
+```
+. ~/ament_ws/install_isolated/local_setup.sh
+. ~/ros2_java_ws/install_isolated/local_setup.sh
+set_and_get_parameters_java
+```
+
+List parameters:
+
+```
+. ~/ament_ws/install_isolated/local_setup.sh
+. ~/ros2_java_ws/install_isolated/local_setup.sh
+list_parameters_java
+```
+
 
 You can also combine any scenario where the talker/listener or client/service are written in Java, Python and C++ and they should talk to each other
 
