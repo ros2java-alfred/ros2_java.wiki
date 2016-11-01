@@ -1,7 +1,63 @@
-## Install
+## Install & Build
 
-## Build
+```
+mkdir -p ~/ros2_java_ws/src
+cd ~/ros2_java_ws
+wget https://gist.githubusercontent.com/Theosakamg/d9259bbc708c5145255fbdeb25e65e19/raw/18908a464ad1011f55e7d8e7bca774c7b45b344c/ros2_java_desktop.repos
+vcs import ~/ros2_java_ws/src < ros2_java_desktop.repos
+cd ~/ros2_java_ws/src/ros2/rosidl
+patch -p1 < ../../ros2_java/ros2_java/rosidl_ros2_java.diff
+cd ~/ros2_java_ws
+. ~/ament_ws/install_isolated/local_setup.sh
+ament build --symlink-install --isolated
+```
 
 ## Run
+
+Now you can just run a couple of examples.
+
+Talker and Listener
+-------------------
+
+Talker:
+
+```
+. ~/ament_ws/install_isolated/local_setup.sh
+. ~/ros2_java_ws/install_isolated/local_setup.sh
+cd ~/ros2_java_ws
+talker_java
+```
+
+Listener:
+
+```
+. ~/ament_ws/install_isolated/local_setup.sh
+. ~/ros2_java_ws/install_isolated/local_setup.sh
+cd ~/ros2_java_ws
+listener_java
+```
+
+Client and Service
+------------------
+
+Client:
+
+```
+. ~/ament_ws/install_isolated/local_setup.sh
+. ~/ros2_java_ws/install_isolated/local_setup.sh
+cd ~/ros2_java_ws
+add_two_ints_client_java
+```
+
+Service:
+
+```
+. ~/ament_ws/install_isolated/local_setup.sh
+. ~/ros2_java_ws/install_isolated/local_setup.sh
+cd ~/ros2_java_ws
+add_two_ints_service_java
+```
+
+You can also combine any scenario where the talker/listener or client/service are written in Java, Python and C++ and they should talk to each other
 
 ## Test
