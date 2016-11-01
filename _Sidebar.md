@@ -1,4 +1,4 @@
 * [[Home]]
-* [[Desktop]]
-* [[Android]]
+* [[Desktop workspace]]
+* [[Android workspace]]
 * [[Utils]] (CLI tools)
