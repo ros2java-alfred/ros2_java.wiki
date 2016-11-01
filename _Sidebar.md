@@ -1,3 +1,3 @@
-* [[wiki]]
+* [[Home]]
 * [[Desktop]]
 * [[Android]]
