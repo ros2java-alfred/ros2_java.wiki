@@ -22,6 +22,8 @@ _base on esteve/ros2_java repo, with design of rosjava (ROS1)._
 ## Roadmap
 + Graph
 + Time
++ intraprocess communication (esteve)
++ DDS domain separation (esteve)
 + ... (at your comments) 
 
 ## Usages
