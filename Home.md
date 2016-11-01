@@ -10,9 +10,9 @@ _base on esteve/ros2_java repo, with design of rosjava (ROS1)._
 * JNI Cache Messages
 
 ### Extra Features (rcljava_utils)
-* rostopics CLI
-* rosservices CLI
-* rosparam CLI
+* ros2topics_java CLI
+* ros2services_java CLI
+* ros2param_java CLI
 
 ### Examples (rcljava_examples)
 * Parameters (set_and_get, list , event)
