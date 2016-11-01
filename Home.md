@@ -26,6 +26,5 @@ _base on esteve/ros2_java repo, with design of rosjava (ROS1)._
 
 ## Usages
 
-[[Desktop]]
-
-[[Android]]
+[[Desktop workspace]]
+[[Android workspace]]
