@@ -2,4 +2,6 @@
 * [[Motivation]]
 * [[Desktop workspace]]
 * [[Android workspace]]
+* [[Alfred Java workspace]]
+* [[Alfred Android workspace]]
 * [[CLI tools|Utils]]
