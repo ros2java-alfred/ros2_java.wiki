@@ -35,6 +35,8 @@ Type ros2service_java <command> -h for more detailed usage, e.g. 'ros2service_ja
 Parameters
 -------------------
 
+_From rclcpp package_
+
 ```
-//TODO
+$ ros2param list
 ```
