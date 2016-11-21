@@ -77,3 +77,5 @@ list_parameters_java
 You can also combine any scenario where the talker/listener or client/service are written in Java, Python and C++ and they should talk to each other
 
 ## Test
+
+`ament test --symlink-install --isolated`
