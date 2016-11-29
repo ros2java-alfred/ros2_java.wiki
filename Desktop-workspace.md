@@ -12,7 +12,7 @@ cd ~/ros2_java_ws
 ament build --symlink-install --isolated
 ```
 
-## Run
+## Run [![Build Status](https://travis-ci.org/ros2java-alfred/ros2_java.svg?branch=master)](https://travis-ci.org/ros2java-alfred/ros2_java)
 
 Now you can just run a couple of examples.
 
