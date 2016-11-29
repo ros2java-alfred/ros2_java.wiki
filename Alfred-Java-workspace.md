@@ -12,17 +12,22 @@ patch -p1 < ../../ros2_java/ros2_java/rosidl_ros2_java.diff
 cd ~/ros2_java_ws
 . ~/ament_ws/install_isolated/local_setup.sh
 ament build --symlink-install --isolated
+. ./install_isolated/local_setup.sh
 ```
 
 ## Run
 
-### XBMC/Kodi Driver Node
+### XBMC/Kodi Driver Node [![Build Status](https://travis-ci.org/rosalfred/smarthome_media_kodi_driver.svg?branch=ros2)](https://travis-ci.org/rosalfred/smarthome_media_kodi_driver)
 
-// TODO
+```
+smarthome_media_kodi_driver
+```
 
-### SamsungTV Driver Node
+### SamsungTV Driver Node [![Build Status](https://travis-ci.org/rosalfred/smarthome_media_samsungtv_driver.svg?branch=ros2)](https://travis-ci.org/rosalfred/smarthome_media_samsungtv_driver)
 
-// TODO
+```
+smarthome_media_samsungtv_driver
+```
 
 ### Onkyo Driver Node
 
@@ -32,13 +37,17 @@ ament build --symlink-install --isolated
 
 // TODO
 
-### Bot Node
+### Bot Node [![Build Status](https://travis-ci.org/rosalfred/alfred_bot.svg?branch=ros2)](https://travis-ci.org/rosalfred/alfred_bot)
 
-// TODO
+```
+alfred_bot
+```
 
-### Memory Node
+### Memory Node [![Build Status](https://travis-ci.org/rosalfred/smarthome_memory.svg?branch=ros2)](https://travis-ci.org/rosalfred/smarthome_memory)
 
-// TODO
+```
+smarthome_memory
+```
 
 ### Heater Node
 
@@ -47,3 +56,9 @@ ament build --symlink-install --isolated
 ### Lighting Node
 
 // TODO
+
+## Libraries
+
+smarthome_media_model  : [![Build Status](https://travis-ci.org/rosalfred/smarthome_media_model.svg?branch=ros2)](https://travis-ci.org/rosalfred/smarthome_media_model)
+
+smarthome_common_driver : [![Build Status](https://travis-ci.org/rosalfred/smarthome_common_driver.svg?branch=ros2)](https://travis-ci.org/rosalfred/smarthome_common_driver)
