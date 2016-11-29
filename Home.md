@@ -11,6 +11,7 @@ _base on esteve/ros2_java repo, with design of rosjava (ROS1)._
 * JNI Cache Messages
 
 ### Extra Features (rcljava_utils)
+* ros2nodes_java CLI
 * ros2topics_java CLI
 * ros2services_java CLI
 * ros2param_java CLI
