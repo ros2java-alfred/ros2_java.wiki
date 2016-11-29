@@ -1,7 +1,7 @@
 * [[Home]]
 * [[Motivation]]
 * Install Environment
-  * [[Desktop workspace]]
+  * [[Java workspace]]
   * [[Android workspace]]
   * [[Alfred Java workspace]]
   * [[Alfred Android workspace]]
