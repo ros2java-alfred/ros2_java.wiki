@@ -17,7 +17,7 @@ cd ~/ros2_android_ws
 // TODO build
 ```
 
-## Run
+## Run [![Build Status](https://travis-ci.org/ros2java-alfred/ros2_android.svg?branch=master)](https://travis-ci.org/ros2java-alfred/ros2_android)
 
 Talker:
 
