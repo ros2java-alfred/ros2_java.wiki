@@ -5,8 +5,9 @@ _base on esteve/ros2_java repo, with design of rosjava (ROS1)._
 ## Features (rcljava, rcljava_common, rosidl_generator_java)
 * Subscriber/Publisher
 * Services Server/Client
-* Parameters node _(Experimental)_
-* Qos _(Experimental)_
+* Parameters node
+* Graph name
+* Qos
 * JNI Cache Messages
 
 ### Extra Features (rcljava_utils)
@@ -20,14 +21,7 @@ _base on esteve/ros2_java repo, with design of rosjava (ROS1)._
 * Topics (Talker, Listener, IMU listener)
 
 ## Roadmap
-+ Graph
 + Time
 + intraprocess communication (esteve)
 + DDS domain separation (esteve)
 + ... (at your comments) 
-
-## Usages
-
-[[Desktop workspace]]
-
-[[Android workspace]]
