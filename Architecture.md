@@ -12,6 +12,6 @@
 
 ## rcljava core
 
-Relation between rcljava and rcljava_common are a special case.
+Relation between rcljava and rcljava_common are special case.
 
 For building, rcljava is dependant of rcljava_common. But at runtime, rcljava_common use rcljava for loading JNI libraries.
