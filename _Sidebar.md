@@ -6,6 +6,7 @@
   * [[Alfred Java workspace]]
   * [[Alfred Android workspace]]
 * Documentation
+  * [[Architecture]]
   * [[Java node]]
   * [[Android node]]
   * [[Alfred node]]
