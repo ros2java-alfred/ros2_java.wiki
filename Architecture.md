@@ -9,3 +9,9 @@
  - **rosidl_generate_java** : use for build Java message/service with CMake
  - **rcljava**
  - **rcljava_common**
+
+## rcljava core
+
+Relation between rcljava and rcljava_common are a special case.
+
+For building, rcljava is dependant of rcljava_common. But at runtime, rcljava_common use rcljava for loading JNI libraries.
