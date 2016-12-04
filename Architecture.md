@@ -15,3 +15,5 @@
 Relation between rcljava and rcljava_common are special case.
 
 For building, rcljava is dependant of rcljava_common. But at runtime, rcljava_common use rcljava for loading JNI libraries.
+
+![](https://raw.githubusercontent.com/ros2java-alfred/ros2_java/master/rcljava/doc/ROSJAVA2_Class.png)
