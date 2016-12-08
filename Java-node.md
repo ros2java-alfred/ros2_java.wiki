@@ -59,7 +59,7 @@ ament {
 
     scripts {
         my_package_java {
-            mainClassName = 'tdl.domain.MyNode'
+            mainClassName = 'tld.domain.MyNode'
         }
     }
 }
