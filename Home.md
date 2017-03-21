@@ -23,6 +23,6 @@ _base on esteve/ros2_java repo, with design of rosjava (ROS1)._
 
 ## Roadmap
 + Time
-+ intraprocess communication (esteve)
-+ DDS domain separation (esteve)
++ intraprocess communication
++ DDS domain separation
 + ... (at your comments) 
