@@ -21,3 +21,4 @@ with:
 * bug fixed (generator msg)
 * enable JNI cache (generator msg)
 * packages
+* ROS2 launcher
