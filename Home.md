@@ -1,6 +1,6 @@
 # Welcome to the ros2_java wiki!
 
-_base on esteve/ros2_java repo, with design of rosjava (ROS1)._
+_base on esteve/ros2_java repo, with java design._
 
 ## Features (rcljava, rcljava_common, rosidl_generator_java)
 * Subscriber/Publisher
