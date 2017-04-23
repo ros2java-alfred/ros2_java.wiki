@@ -11,5 +11,5 @@
   * [[Android node]]
   * [[Alfred node]]
   * [[CI Architecture]]
-  * [[Work with Docker image]]
+  * [[Docker images]]
 * [[CLI tools|Utils]]
