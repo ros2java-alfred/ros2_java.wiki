@@ -16,7 +16,7 @@ _initiated by esteve:_
 
 > Yep! Make sure to use [this fork](https://github.com/eProsima/Fast-RTPS/pull/26) as your DDS vendor.
 
-This is a variation of implementation with same pattern than rosjava (ROS1) to facilitate migration.
+This is a variation of implementation with similar pattern than rosjava (ROS1).
 with:
 * bug fixed (generator msg)
 * enable JNI cache (generator msg)
