@@ -9,7 +9,7 @@ cd ~/ros2_java_ws/src/ros2/rosidl_typesupport && patch -p1 < ../../ros2_java/ros
 cd ~/ros2_java_ws/src/eProsima/Fast-RTPS && git submodule init && git submodule update
 cd ~/ros2_java_ws
 . ~/ament_ws/install_isolated/local_setup.sh
-ament build --symlink-install --isolated
+ament build --symlink-install --isolated --skip-packages "composition test_communication"
 ```
 
 ## Run [![Build Status](https://travis-ci.org/ros2java-alfred/ros2_java.svg?branch=master)](https://travis-ci.org/ros2java-alfred/ros2_java)
