@@ -41,7 +41,7 @@ with
 create Gradle `build.gradle` with
 ```
 plugins {
-    id "org.ros2.rcljava" version "0.4.7"
+    id "org.ros2.rcljava" version "0.4.8"
 }
 
 apply plugin: 'org.ros2.rcljava'
