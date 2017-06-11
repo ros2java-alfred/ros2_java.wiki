@@ -41,7 +41,7 @@ with
 create Gradle `build.gradle` with
 ```
 plugins {
-    id "org.ros2.rcljava" version "0.4.8"
+    id "org.ros2.rcljava" version "0.4.10"
 }
 
 apply plugin: 'org.ros2.rcljava'
@@ -83,16 +83,16 @@ import std_msgs.msg.String;
 
 public class MyNode {
 
-    public static void main(String arg[]) {
+    public static void main(String args[]) {
         // Initialize RCL
-        RCLJava.rclJavaInit();
+        RCLJava.rclJavaInit(args);
 
         // Let's create a Node
         Node node = RCLJava.createNode("my_package");
 
         String msg = new String();
         Publisher<String> publisher = node.<String>createPublisher(String.class, "my_topic");
-
+java
         while(RCLJava.ok()) {
             msg.setData("Hello World");
 
