@@ -92,7 +92,7 @@ public class MyNode {
 
         String msg = new String();
         Publisher<String> publisher = node.<String>createPublisher(String.class, "my_topic");
-java
+
         while(RCLJava.ok()) {
             msg.setData("Hello World");
 
