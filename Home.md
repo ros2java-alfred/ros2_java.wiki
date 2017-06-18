@@ -9,7 +9,7 @@ _base on esteve/ros2_java repo, with java design._
 * Graph name
 * Qos
 * JNI Cache Messages
-* Time
+* Time/Timers
 
 ### Extra Features (rcljava_utils)
 * ros2node_java CLI
