@@ -12,10 +12,12 @@ _base on esteve/ros2_java repo, with java design._
 * Time
 
 ### Extra Features (rcljava_utils)
-* ros2nodes_java CLI
-* ros2topics_java CLI
-* ros2services_java CLI
+* ros2node_java CLI
+* ros2topic_java CLI
+* ros2service_java CLI
 * ros2param_java CLI
+
+> TODO : need to refactor to ros2_java cmd.
 
 ### Examples (rcljava_examples)
 * Parameters (set_and_get, list , event)
