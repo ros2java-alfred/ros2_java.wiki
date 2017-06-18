@@ -9,6 +9,7 @@ _base on esteve/ros2_java repo, with java design._
 * Graph name
 * Qos
 * JNI Cache Messages
+* Time
 
 ### Extra Features (rcljava_utils)
 * ros2nodes_java CLI
@@ -22,7 +23,6 @@ _base on esteve/ros2_java repo, with java design._
 * Topics (Talker, Listener, IMU listener)
 
 ## Roadmap
-+ Time
 + intraprocess communication
 + DDS domain separation
 + ... (at your comments) 
