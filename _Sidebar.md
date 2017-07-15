@@ -13,4 +13,5 @@
   * [[Alfred node]]
   * [[CI Architecture]]
   * [[Docker images]]
+  * [[Builds Status]]
 * [[CLI tools|Utils]]
