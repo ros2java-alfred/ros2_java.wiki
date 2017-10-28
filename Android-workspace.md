@@ -1,6 +1,6 @@
 ## Install & Build
 
->> NOT MAINTAINED...
+>> SID...
 
 ```
 mkdir -p ~/ros2_android_ws/src
