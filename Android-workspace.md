@@ -18,7 +18,31 @@ touch src/ros2/rcl_interfaces/test_msgs/AMENT_IGNORE
 
 cd ~/ros2_android_ws
 . ~/ament_ws/install_isolated/local_setup.sh
-// TODO build
+
+export ANDROID_HOME=/opt/android-sdk
+export ANDROID_NDK=$ANDROID_HOME/ndk-bundle // Path to your Android NDK
+export PYTHON_PATH=/usr/bin/python3
+export ROOT_PATH="$CURRENT_PATH/../ament_ws/install_isolated;$CURRENT_PATH/install_isolated"
+export ROS2JAVA_PATH=$ANDROID_NDK/build/cmake/android.toolchain.cmake
+export ANDROID_LANG=arm-linux-androideabi-clang
+export ANDROID_ABI=armeabi-v7a
+export ANDROID_VER=android-21
+
+ament build --isolated --force-cmake-config --cmake-args \
+  -DTHIRDPARTY=ON \
+  -DPYTHON_EXECUTABLE=$PYTHON_PATH \
+  -DCMAKE_FIND_ROOT_PATH=$ROOT_PATH \
+  -DCMAKE_TOOLCHAIN_FILE=$ROS2JAVA_PATH \
+  -DANDROID_FUNCTION_LEVEL_LINKING=OFF \
+  -DANDROID_TOOLCHAIN_NAME=$ANDROID_LANG \
+  -DANDROID_STL=gnustl_shared \
+  -DANDROID_ABI=$ANDROID_ABI \
+  -DANDROID_NDK=$ANDROID_NDK \
+  -DANDROID_NATIVE_API_LEVEL=$ANDROID_VER \
+  -DANDROID_HOME=$ANDROID_HOME \
+  -DCOMPILE_EXAMPLES=OFF \
+  -- \
+  --ament-gradle-args -Pament.android_stl=gnustl_shared -Pament.android_abi=$ANDROID_ABI       -Pament.android_ndk=$ANDROID_NDK --stacktrace --parallel --daemon --configure-on-demand --
 ```
 
 ## Run [![Build Status](https://travis-ci.org/ros2java-alfred/ros2_android.svg?branch=master)](https://travis-ci.org/ros2java-alfred/ros2_android)
