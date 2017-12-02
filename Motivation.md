@@ -14,7 +14,7 @@ _initiated by esteve:_
 > Including Android?
 > ------------------
 
-> Yep! Make sure to use [this fork](https://github.com/eProsima/Fast-RTPS/pull/26) as your DDS vendor.
+> Yep!
 
 This is a variation of implementation with similar pattern than rosjava (ROS1).
 with:
