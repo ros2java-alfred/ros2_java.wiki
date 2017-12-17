@@ -1,1 +1,1 @@
-Alfred © 2016-2017 - All right reserved - Wiki
+Alfred © 2016-2018 - All right reserved - Wiki
