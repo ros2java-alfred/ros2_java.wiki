@@ -8,6 +8,7 @@
   * [[Alfred Android workspace]]
 * Documentation
   * [[Architecture]]
+  * [[Java Interfaces (msg/srv)]]
   * [[Java node]]
   * [[Android node]]
   * [[Alfred node]]
