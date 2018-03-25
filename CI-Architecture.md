@@ -8,7 +8,7 @@ Concept is to separate in many build...
 
 ## Workflow
 
-![CI Workflow](https://github.com/ros2java-alfred/ros2_java/raw/master/rcljava/doc/CI-Workflow.png)
+![CI Workflow](https://github.com/ros2java-alfred/ros2_java/raw/master/docs/CI-Workflow.png)
 
 ### Steps
 
